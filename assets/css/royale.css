@@ -1,0 +1,211 @@
+@import url('https://fonts.googleapis.com/css2?family=Luckiest+Guy&family=Open+Sans:wght@400;700&display=swap');
+
+:root {
+    --cr-blue: #4687fa;
+    --cr-red: #fc4d4d;
+    --cr-gold: #fccf3e;
+    --cr-wood: #4e2a14;
+    --card-common: #8aaaff;
+    --card-rare: #faa936;
+    --card-epic: #c54bf7;
+    --card-legendary: linear-gradient(135deg, #28f3ff 0%, #3669fa 50%, #e636fa 100%);
+    --bg-dark: #1c1c1c;
+}
+
+body {
+    background-color: #111;
+    background-image: radial-gradient(#2a2a2a 15%, transparent 16%), radial-gradient(#2a2a2a 15%, transparent 16%);
+    background-size: 60px 60px;
+    background-position: 0 0, 30px 30px;
+    font-family: 'Open Sans', sans-serif;
+    color: white;
+    overflow-x: hidden;
+}
+
+h1, h2, h3, .btn-royale, .price-badge {
+    font-family: 'Luckiest Guy', cursive;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    text-shadow: 2px 2px 0px #000;
+}
+
+/* NAVBAR */
+.navbar-royale {
+    background: linear-gradient(to bottom, #383838, #1a1a1a);
+    border-bottom: 4px solid #000;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.5);
+}
+
+.brand-royale {
+    color: var(--cr-gold) !important;
+    font-size: 1.8rem;
+    text-shadow: 0 0 10px rgba(252, 207, 62, 0.6);
+}
+
+/* HERO SECTION */
+.hero-arena {
+    padding: 100px 0 50px;
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.8)), url('https://source.unsplash.com/1600x900/?castle,fantasy');
+    background-size: cover;
+    background-position: center;
+    border-bottom: 5px solid var(--cr-wood);
+    text-align: center;
+}
+
+.hero-title {
+    font-size: 4rem;
+    color: white;
+    -webkit-text-stroke: 2px black;
+    text-shadow: 4px 4px 0px #333;
+    margin-bottom: 20px;
+}
+
+.hero-subtitle {
+    font-size: 1.5rem;
+    color: var(--cr-gold);
+    background: rgba(0,0,0,0.6);
+    display: inline-block;
+    padding: 10px 20px;
+    border-radius: 20px;
+    border: 2px solid var(--cr-wood);
+}
+
+/* CARTAS */
+.card-royale {
+    background: #2b2b2b;
+    border-radius: 15px;
+    border: 3px solid #000;
+    position: relative;
+    overflow: hidden;
+    transition: transform 0.2s;
+    transform-style: preserve-3d;
+    margin-bottom: 30px;
+}
+
+.card-img-container {
+    padding: 20px;
+    background: radial-gradient(circle at center, #444 0%, #222 100%);
+    text-align: center;
+    border-bottom: 2px solid #000;
+    height: 140px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.card-img-container img {
+    max-height: 90px;
+    max-width: 80%;
+    filter: drop-shadow(0 5px 5px rgba(0,0,0,0.5));
+}
+
+.card-body-royale {
+    padding: 15px;
+    text-align: center;
+    background: url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNCIgaGVpZ2h0PSI0IiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxwYXRoIGQ9Ik0wIDBoNHY0SDB6IiBmaWxsPSIjMzMzIiBmaWxsLW9wYWNpdHk9IjAuMSIvPjwvc3ZnPg==');
+}
+
+.card-desc {
+    font-size: 0.9rem;
+    color: #ccc;
+    margin-bottom: 15px;
+    min-height: 40px;
+}
+
+/* Rarezas de Cartas (Bordes) */
+.rarity-common { border-color: var(--card-common); box-shadow: 0 0 10px var(--card-common); }
+.rarity-rare { border-color: var(--card-rare); box-shadow: 0 0 10px var(--card-rare); }
+.rarity-epic { border-color: var(--card-epic); box-shadow: 0 0 15px var(--card-epic); }
+.rarity-legendary { 
+    border-image: var(--card-legendary) 1; 
+    border-width: 4px;
+    border-style: solid;
+    box-shadow: 0 0 20px rgba(40, 243, 255, 0.4);
+}
+
+/* SELECTOR ESTILO JUEGO */
+.select-royale {
+    background: #111;
+    color: white;
+    border: 2px solid #555;
+    border-radius: 8px;
+    padding: 8px;
+    width: 100%;
+    margin-bottom: 15px;
+    font-weight: bold;
+}
+
+/* PRECIO */
+.price-badge {
+    background: var(--cr-gold);
+    color: #4e2a14;
+    font-size: 1.8rem;
+    padding: 5px 15px;
+    border-radius: 50px;
+    border: 2px solid #fff;
+    box-shadow: 0 4px 0 #b8860b;
+    display: inline-block;
+    margin-bottom: 15px;
+    transform: rotate(-3deg);
+}
+
+/* BOTÓN DE COMPRA (Estilo Botón Batalla) */
+.btn-royale {
+    background: linear-gradient(to bottom, #ffe600, #ffae00);
+    color: #4e2a14;
+    border: none;
+    width: 100%;
+    padding: 12px;
+    font-size: 1.2rem;
+    border-radius: 10px;
+    border-bottom: 4px solid #b8860b;
+    transition: all 0.1s;
+    position: relative;
+    top: 0;
+}
+
+.btn-royale:active {
+    top: 4px;
+    border-bottom: 0px solid #b8860b;
+    box-shadow: inset 0 3px 5px rgba(0,0,0,0.3);
+}
+
+.btn-royale:hover {
+    filter: brightness(1.1);
+}
+
+/* FOOTER */
+footer {
+    background: #000;
+    border-top: 4px solid var(--cr-blue);
+    padding: 40px 0;
+    margin-top: 50px;
+}
+
+/* ANIMACIONES */
+.floating-icon { animation: float 3s ease-in-out infinite; }
+@keyframes float {
+    0% { transform: translateY(0px); }
+    50% { transform: translateY(-10px); }
+    100% { transform: translateY(0px); }
+}
+
+/* EASTER EGG */
+#king-emote {
+    position: fixed;
+    bottom: -200px;
+    right: 20px;
+    width: 150px;
+    transition: bottom 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    z-index: 9999;
+}
+.show-emote { bottom: 20px !important; }
+.speech-bubble {
+    background: white;
+    color: black;
+    padding: 10px;
+    border-radius: 10px;
+    font-weight: bold;
+    text-align: center;
+    box-shadow: 0 5px 10px rgba(0,0,0,0.2);
+}

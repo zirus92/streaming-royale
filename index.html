@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>Streaming Royale | Cuentas Premium a Precios de Arena</title>
+    <meta name="description" content="Streaming Royale: Consigue tus cuentas de Netflix, Disney+, HBO y más. Precios legendarios, entrega inmediata y garantía real. ¡Únete a la batalla del streaming!">
+    <meta name="keywords" content="netflix barato, disney plus, hbo max, cuentas streaming, mexico, clash royale style, streaming premium">
+    <meta name="author" content="Streaming Royale">
+    
+    <meta property="og:title" content="Streaming Royale 👑">
+    <meta property="og:description" content="Desbloquea las mejores series y películas con nuestras cuentas Legendarias. ¡Entra a la arena ahora!">
+    <meta property="og:image" content="assets/img/swords.svg">
+    <meta property="og:type" content="website">
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Store",
+      "name": "Streaming Royale",
+      "description": "Venta de cuentas de streaming premium",
+      "telephone": "+529141229287",
+      "url": "http://tusitio.com"
+    }
+    </script>
+
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet"> <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+    
+    <link rel="stylesheet" href="assets/css/royale.css">
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark navbar-royale sticky-top">
+        <div class="container">
+            <a class="navbar-brand brand-royale" href="#">
+                <img src="favicon.svg" width="40" height="40" alt="Crown" class="d-inline-block align-text-top me-2 floating-icon">
+                Streaming Royale
+            </a>
+            <div class="d-flex">
+                <a href="#arena" class="btn btn-sm btn-outline-warning text-white border-2 fw-bold">Ver Mazo</a>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero-arena">
+        <div class="container" data-aos="zoom-in">
+            <h1 class="hero-title">¡Domina el <span style="color:var(--cr-red)">Streaming</span>!</h1>
+            <div class="hero-subtitle mb-4">
+                <i class="bi bi-star-fill text-warning"></i> Calidad 4K Garantizada
+            </div>
+            <p class="lead text-white text-shadow mb-4">Desbloquea perfiles legendarios de entretenimiento por una fracción de elixir.</p>
+            <a href="#arena" class="btn btn-royale" style="max-width: 250px;">ENTRAR A LA ARENA</a>
+        </div>
+    </header>
+
+    <main class="container py-5" id="arena">
+        <div class="row text-center mb-5">
+            <div class="col">
+                <h2 style="color: white; font-size: 3rem;">Tu Mazo de Batalla</h2>
+                <p class="text-white-50">Selecciona tus perfiles para empezar</p>
+            </div>
+        </div>
+
+        <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 row-cols-xl-4 g-4">
+
+            <div class="col" data-aos="fade-up" data-aos-delay="100">
+                <div class="card-royale rarity-legendary" data-tilt data-tilt-glare data-tilt-max-glare="0.5">
+                    <div class="card-img-container">
+                        <img src="assets/img/netflix.svg" alt="Netflix">
+                    </div>
+                    <div class="card-body-royale">
+                        <h3>Netflix</h3>
+                        <p class="card-desc">El perfil más fuerte del mazo. Películas y series originales sin límites.</p>
+                        
+                        <select class="form-select select-royale plan-selector">
+                            <option value="Estándar" data-price="70">Estándar (1 Pantalla)</option>
+                            <option value="Premium" data-price="85" selected>Premium 4K</option>
+                        </select>
+                        
+                        <div class="price-badge">$<span class="price-val">85</span></div>
+                        <button class="btn btn-royale btn-buy">DESPLEGAR</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col" data-aos="fade-up" data-aos-delay="200">
+                <div class="card-royale rarity-rare" data-tilt>
+                    <div class="card-img-container">
+                        <img src="assets/img/disney.svg" alt="Disney">
+                    </div>
+                    <div class="card-body-royale">
+                        <h3>Disney+</h3>
+                        <p class="card-desc">Ideal para combos familiares. Marvel, Star Wars y Pixar.</p>
+                        
+                        <div class="select-royale text-center text-muted" style="border:none; background:transparent;">Plan Premium</div>
+                        
+                        <div class="price-badge">$<span class="price-val">50</span></div>
+                        <button class="btn btn-royale btn-buy">DESPLEGAR</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col" data-aos="fade-up" data-aos-delay="300">
+                <div class="card-royale rarity-epic" data-tilt>
+                    <div class="card-img-container">
+                        <img src="assets/img/hbomax.svg" alt="Max">
+                    </div>
+                    <div class="card-body-royale">
+                        <h3>Max</h3>
+                        <p class="card-desc">Contenido exclusivo de alta calidad. Elixir bien gastado.</p>
+                        
+                        <select class="form-select select-royale plan-selector">
+                            <option value="Estándar" data-price="36" selected>Estándar</option>
+                            <option value="Platino" data-price="40">Platino 4K</option>
+                        </select>
+                        
+                        <div class="price-badge">$<span class="price-val">36</span></div>
+                        <button class="btn btn-royale btn-buy">DESPLEGAR</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col" data-aos="fade-up" data-aos-delay="400">
+                <div class="card-royale rarity-common" data-tilt>
+                    <div class="card-img-container">
+                        <img src="assets/img/primevideo.png" alt="Prime">
+                    </div>
+                    <div class="card-body-royale">
+                        <h3>Prime Video</h3>
+                        <p class="card-desc">Envíos rápidos y series top. Una perfil versátil.</p>
+                        
+                         <select class="form-select select-royale plan-selector">
+                            <option value="Con anuncios" data-price="35">Con Anuncios</option>
+                            <option value="Sin anuncios" data-price="40" selected>Sin Anuncios</option>
+                        </select>
+                        
+                        <div class="price-badge">$<span class="price-val">40</span></div>
+                        <button class="btn btn-royale btn-buy">DESPLEGAR</button>
+                    </div>
+                </div>
+            </div>
+            
+             <div class="col" data-aos="fade-up" data-aos-delay="500">
+                <div class="card-royale rarity-rare" data-tilt>
+                    <div class="card-img-container">
+                        <img src="assets/img/paramount.svg" alt="Paramount">
+                    </div>
+                    <div class="card-body-royale">
+                        <h3>Paramount+</h3>
+                        <p class="card-desc">Entretenimiento de montaña. Deportes y series.</p>
+                        
+                        <div class="select-royale text-center text-muted" style="border:none; background:transparent;">Acceso Total</div>
+                        
+                        <div class="price-badge">$<span class="price-val">35</span></div>
+                        <button class="btn btn-royale btn-buy">DESPLEGAR</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col" data-aos="fade-up" data-aos-delay="600">
+                <div class="card-royale rarity-common" data-tilt>
+                    <div class="card-img-container">
+                        <img src="assets/img/vix.svg" alt="Vix">
+                    </div>
+                    <div class="card-body-royale">
+                        <h3>ViX Premium</h3>
+                        <p class="card-desc">Novelas y Liga MX. La favorita local.</p>
+                        
+                        <div class="select-royale text-center text-muted" style="border:none; background:transparent;">Plan Premium</div>
+                        
+                        <div class="price-badge">$<span class="price-val">30</span></div>
+                        <button class="btn btn-royale btn-buy">DESPLEGAR</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col" data-aos="fade-up" data-aos-delay="700">
+                <div class="card-royale rarity-epic" data-tilt>
+                    <div class="card-img-container" style="background: linear-gradient(45deg, #00c4cc, #7d2ae8);">
+                        <img src="assets/img/canva.svg" alt="Canva">
+                    </div>
+                    <div class="card-body-royale">
+                        <h3>Canva Pro</h3>
+                        <p class="card-desc">Diseña como un rey. Plantillas ilimitadas.</p>
+                        
+                        <select class="form-select select-royale plan-selector">
+                            <option value="Invitación" data-price="40">Invitación</option>
+                            <option value="Cuenta 1 Mes" data-price="70">Cuenta 1 Mes</option>
+                            <option value="Cuenta 1 Año" data-price="250">Cuenta 1 Año</option>
+                        </select>
+                        
+                        <div class="price-badge">$<span class="price-val">40</span></div>
+                        <button class="btn btn-royale btn-buy">DESPLEGAR</button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </main>
+    
+    <footer class="text-center text-white">
+        <div class="container">
+            <p class="mb-1">Streaming Royale © 2026</p>
+            <p class="text-muted small">No estamos afiliados con Supercell ni las plataformas de streaming.</p>
+            <div class="mt-3">
+                <a href="#" id="secret-trigger" class="text-decoration-none text-secondary">Politica de Privacidad</a> | 
+                <a href="https://wa.me/529141229287" class="text-decoration-none text-secondary">Soporte</a>
+            </div>
+        </div>
+    </footer>
+
+    <div id="king-emote" class="d-flex flex-column align-items-center">
+        <div class="speech-bubble mb-2">¡JI JI JI JA! 👑<br>¡Menciona "REYAZUL" para un descuento!</div>
+        <img src="https://media.tenor.com/On7kvXwcxQIAAAAi/clash-royale.gif" alt="King Laugh" style="width: 100px; border-radius: 50%;">
+    </div>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script> <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.7.0/vanilla-tilt.min.js"></script> <script>
+        AOS.init({
+            duration: 800,
+            once: true
+        });
+    </script>
+    <script src="assets/js/app.js"></script>
+</body>
+</html>
